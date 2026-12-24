@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="20dp"
+    android:background="@drawable/background">
+
+    <ImageView
+        android:id="@+id/imgBluetooth"
+        android:layout_width="130dp"
+        android:layout_height="150dp"
+        android:src="@android:drawable/stat_sys_data_bluetooth"
+        android:layout_marginTop="80dp"
+        android:layout_marginBottom="120dp"/>
+
+    <Button
+        android:id="@+id/btnOn"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="TURN ON"
+        android:textSize="20sp"
+        android:background="@drawable/edittext_bg"
+        android:layout_marginBottom="15dp"/>
+
+    <Button
+        android:id="@+id/btnOff"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="TURN OFF"
+        android:textSize="20sp"
+        android:background="@drawable/edittext_bg"
+        android:layout_marginBottom="15dp"/>
+
+    <Button
+        android:id="@+id/btnDiscover"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="DISCOVERABLE"
+        android:textSize="20sp"
+        android:background="@drawable/edittext_bg"
+        android:layout_marginBottom="15dp"/>
+
+    <Button
+        android:id="@+id/btnPaired"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="GET PAIRED DEVICES"
+        android:background="@drawable/edittext_bg"
+        android:textSize="20sp"/>
+
+</LinearLayout>
